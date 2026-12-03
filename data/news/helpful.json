@@ -1,0 +1,11 @@
+[
+  { "avatar": "../images/avatar1.jpg", "name": "Hengheng", "count": 14, "width": 100 },
+  { "avatar": "../images/avatar2.jpg", "name": "Sophanaroth", "count": 12, "width": 85 },
+  { "avatar": "../images/avatar3.jpg", "name": "Dymond", "count": 10, "width": 75 },
+  { "avatar": "../images/avatar4.jpg", "name": "Rachhit", "count": 9, "width": 70 },
+  { "avatar": "../images/avatar5.png", "name": "Visalbang", "count": 8, "width": 60 },
+  { "avatar": "../images/avatar6.jpg", "name": "Thyea", "count": 7, "width": 50 },
+  { "avatar": "../images/avatar7.jpg", "name": "Sambath", "count": 5, "width": 40 },
+  { "avatar": "../images/avatar8.jpg", "name": "Sophea", "count": 5, "width": 35 },
+  { "avatar": "../images/avatar9.jpg", "name": "Killi", "count": 4, "width": 30 }
+]

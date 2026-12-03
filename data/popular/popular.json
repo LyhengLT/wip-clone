@@ -1,0 +1,120 @@
+[
+  {
+    "id": 1, "avatar": "../images/avatar1.jpg",
+    "name": "Hengheng Chhim", "handle": "@henghengchhim", "pro": true,
+    "bio": "Love to make stuff for the web and thought leader @PimjoLabs 🤝",
+    "links": ["🚀 tailgrids.com", "✨ lineicons.com", "🌐 uideck.com", "📦 formbold.com"], "more": "and More ...🤝",
+    "badges": ["🥇", "🚀", "✅", "🏅", "🌟"],
+    "badge": "TRENDNG", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true, "replies": []
+  },
+  {
+    "id": 2, "avatar": "../images/avatar2.jpg",
+    "name": "Sophanaroth Hang", "handle": "@sophanarothhang", "pro": true,
+    "bio": "Building cool products and shipping every day 🚀",
+    "links": ["🚀 sophanaroth.com", "✨ tailgrids.com"], "more": "and More ...🤝",
+    "badges": ["🚀", "✨", "🏅", "✅", "💎"],
+    "badge": "TRENDING", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true,
+    "replies": [
+      { "avatar": "../images/avatar1.jpg", "name": "Hengheng Chhim", "handle": "@henghengchhim", "bio": "Love to make stuff for the web 🤝", "badges": ["🥇", "🚀", "✅", "🏅", "🌟"] },
+      { "avatar": "../images/avatar2.jpg", "name": "Sophanaroth Hang", "handle": "@sophanarothhang", "bio": "Building cool products every day 🚀", "badges": ["🚀", "✨", "🏅", "✅", "💎"] },
+      { "avatar": "../images/avatar3.jpg", "name": "Dymond Kong", "handle": "@dymondkong", "bio": "Game lover and web designer 🎮", "badges": ["🎮", "🥇", "✅", "🌟", "🎯"] }
+    ]
+  },
+  {
+    "id": 3, "avatar": "../images/avatar3.jpg",
+    "name": "Dymond Kong", "handle": "@dymondkong", "pro": true,
+    "bio": "Game lover and web designer 🎮",
+    "links": [], "more": null,
+    "badges": ["🎮", "🥇", "✅", "🌟", "🎯"],
+    "badge": "MILESTONE", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true,
+    "replies": [
+      { "avatar": "../images/avatar11.jpg", "name": "Liminh Math", "handle": "@liminhmath", "bio": "Team Otres Technology 🐇", "badges": ["🐇", "✅", "🚀", "🌟", "🏅"] },
+      { "avatar": "../images/avatar12.jpg", "name": "Kim Mouy", "handle": "@narycutegurl", "bio": "Always on the go 🐬", "badges": ["🐬", "✅", "🌟", "💎", "🚀"] },
+      { "avatar": "../images/avatar13.jpg", "name": "Sensonita Mit", "handle": "@sensonitamit", "bio": "BIU proud student ❤️", "badges": ["❤️", "✅", "🌟", "🏅", "💡"] },
+      { "avatar": "../images/avatar10.jpg", "name": "Yuri Teng", "handle": "@yuriteng", "bio": "Hard-working student and maker 📚", "badges": ["📚", "✅", "🚀", "💡", "🌟"] },
+      { "avatar": "../images/avatar9.jpg", "name": "Killin Toch", "handle": "@killintoch", "bio": "Game lover and developer 🎮", "badges": ["🎮", "🚀", "✅", "🌟", "🏅"] },
+      { "avatar": "../images/avatar7.jpg", "name": "Sambath Huy", "handle": "@sambathhuy", "bio": "Maker and coffee lover ☕", "badges": ["☕", "✅", "🚀", "🌟", "🎯"] }
+    ]
+  },
+  {
+    "id": 4, "avatar": "../images/avatar4.jpg",
+    "name": "Rachhit Yon", "handle": "@rachhityon", "pro": true,
+    "bio": "Building plugins and widgets for Carrd sites 🔌",
+    "links": [], "more": null,
+    "badges": ["🔌", "✅", "🚀", "🌐", "🏅"],
+    "badge": "TRENDING", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true,
+    "replies": [
+      { "avatar": "../images/avatar14.jpg", "name": "Sreymean Phoeung", "handle": "@sreymeanphoeung", "bio": "Proud member of Otres team 🌸", "badges": ["🌸", "✅", "🚀", "🌟", "💎"] },
+      { "avatar": "../images/avatar1.jpg", "name": "Hengheng Chhim", "handle": "@henghengchhim", "bio": "Love to make stuff for the web 🤝", "badges": ["🥇", "🚀", "✅", "🏅", "🌟"] },
+      { "avatar": "../images/avatar2.jpg", "name": "Sophanaroth Hang", "handle": "@sophanarothhang", "bio": "Building cool products every day 🚀", "badges": ["🚀", "✨", "🏅", "✅", "💎"] }
+    ]
+  },
+  {
+    "id": 5, "avatar": "../images/avatar5.png",
+    "name": "Rachhit Yon", "handle": "@rachhityon", "pro": true,
+    "bio": "Building plugins and widgets for Carrd sites 🔌",
+    "links": [], "more": null,
+    "badges": ["🔌", "✅", "🚀", "🌐", "🏅"],
+    "badge": "TRENDING", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true,
+    "replies": [
+      { "avatar": "../images/avatar14.jpg", "name": "Sreymean Phoeung", "handle": "@sreymeanphoeung", "bio": "Proud member of Otres team 🌸", "badges": ["🌸", "✅", "🚀", "🌟", "💎"] },
+      { "avatar": "../images/avatar1.jpg", "name": "Hengheng Chhim", "handle": "@henghengchhim", "bio": "Love to make stuff for the web 🤝", "badges": ["🥇", "🚀", "✅", "🏅", "🌟"] },
+      { "avatar": "../images/avatar2.jpg", "name": "Sophanaroth Hang", "handle": "@sophanarothhang", "bio": "Building cool products every day 🚀", "badges": ["🚀", "✨", "🏅", "✅", "💎"] }
+    ]
+  },
+  {
+    "id": 6, "avatar": "../images/avatar6.jpg",
+    "name": "Rachhit Yon", "handle": "@rachhityon", "pro": true,
+    "bio": "Building plugins and widgets for Carrd sites 🔌",
+    "links": [], "more": null,
+    "badges": ["🔌", "✅", "🚀", "🌐", "🏅"],
+    "badge": "TRENDING", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true,
+    "replies": [
+      { "avatar": "../images/avatar14.jpg", "name": "Sreymean Phoeung", "handle": "@sreymeanphoeung", "bio": "Proud member of Otres team 🌸", "badges": ["🌸", "✅", "🚀", "🌟", "💎"] },
+      { "avatar": "../images/avatar1.jpg", "name": "Hengheng Chhim", "handle": "@henghengchhim", "bio": "Love to make stuff for the web 🤝", "badges": ["🥇", "🚀", "✅", "🏅", "🌟"] },
+      { "avatar": "../images/avatar2.jpg", "name": "Sophanaroth Hang", "handle": "@sophanarothhang", "bio": "Building cool products every day 🚀", "badges": ["🚀", "✨", "🏅", "✅", "💎"] }
+    ]
+  },
+  {
+    "id": 7, "avatar": "../images/avatar7.jpg",
+    "name": "Rachhit Yon", "handle": "@rachhityon", "pro": true,
+    "bio": "Building plugins and widgets for Carrd sites 🔌",
+    "links": [], "more": null,
+    "badges": ["🔌", "✅", "🚀", "🌐", "🏅"],
+    "badge": "MILESTONE", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true,
+    "replies": [
+      { "avatar": "../images/avatar14.jpg", "name": "Sreymean Phoeung", "handle": "@sreymeanphoeung", "bio": "Proud member of Otres team 🌸", "badges": ["🌸", "✅", "🚀", "🌟", "💎"] },
+      { "avatar": "../images/avatar1.jpg", "name": "Hengheng Chhim", "handle": "@henghengchhim", "bio": "Love to make stuff for the web 🤝", "badges": ["🥇", "🚀", "✅", "🏅", "🌟"] },
+      { "avatar": "../images/avatar2.jpg", "name": "Sophanaroth Hang", "handle": "@sophanarothhang", "bio": "Building cool products every day 🚀", "badges": ["🚀", "✨", "🏅", "✅", "💎"] }
+    ]
+  },
+  {
+    "id": 8, "avatar": "../images/avatar8.jpg",
+    "name": "Rachhit Yon", "handle": "@rachhityon", "pro": true,
+    "bio": "Building plugins and widgets for Carrd sites 🔌",
+    "links": [], "more": null,
+    "badges": ["🔌", "✅", "🚀", "🌐", "🏅"],
+    "badge": "MILESTONE", "title": "Introducing Tailgrids 3.0",
+    "body": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built...",
+    "readPost": true,
+    "replies": [
+      { "avatar": "../images/avatar14.jpg", "name": "Sreymean Phoeung", "handle": "@sreymeanphoeung", "bio": "Proud member of Otres team 🌸", "badges": ["🌸", "✅", "🚀", "🌟", "💎"] },
+      { "avatar": "../images/avatar1.jpg", "name": "Hengheng Chhim", "handle": "@henghengchhim", "bio": "Love to make stuff for the web 🤝", "badges": ["🥇", "🚀", "✅", "🏅", "🌟"] },
+      { "avatar": "../images/avatar2.jpg", "name": "Sophanaroth Hang", "handle": "@sophanarothhang", "bio": "Building cool products every day 🚀", "badges": ["🚀", "✨", "🏅", "✅", "💎"] }
+    ]
+  }
+]

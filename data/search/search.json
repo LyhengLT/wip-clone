@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1, "avatar": "/wip-clone/images/avatar1.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🥇", "🚀", "✅", "🏅", "🌟"],
+    "text": "greatest of all time is Leo Messi",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago"
+  },
+  {
+    "id": 2, "avatar": "/wip-clone/images/avatar2.jpg",
+    "name": "Ivan Morgillo", "handle": "@ivanmorgillo", "pro": true,
+    "bio": "Android dev & maker shipping indie apps 📱",
+    "links": ["🌐 ivanmorgillo.com"], "more": "and More ...🤝",
+    "badges": ["🚀", "✨", "🏅", "✅", "💎"],
+    "text": "Brands are almost done 🐟",
+    "mention": { "tag": "#mygoo", "logo": "/wip-clone/images/tiny.svg", "name": "Mygoo", "handle": "#mygoo", "desc": "A cool branding project in the making" },
+    "embed": null, "likes": "1", "time": "2h ago",
+    "replies": [
+      { "avatar": "/wip-clone/images/avatar3.jpg", "name": "Dymond Kong", "handle": "@dymondkong", "bio": "Game lover and web designer 🎮", "badges": ["🎮", "🥇", "✅", "🌟", "🎯"] }
+    ]
+  },
+  {
+    "id": 3, "avatar": "/wip-clone/images/avatar3.jpg",
+    "name": "Valerian Saliou", "handle": "@valerian", "pro": true,
+    "bio": "Building Crisp & shipping open source tools 🛠️",
+    "links": ["🌐 valeriansaliou.name"], "more": "and More ...🤝",
+    "badges": ["🎮", "🥇", "✅", "🌟", "🎯"],
+    "text": "get annoyed again with another bank KYC due to fucking regulations, it'll never stop AKA \"Burnout by Regulation\" 😩",
+    "mention": { "tag": "#life", "logo": "/wip-clone/images/tiny.svg", "name": "Life", "handle": "#life", "desc": "Life tracking and personal improvement" },
+    "embed": "/wip-clone/images/pewdiepie.jpg", "likes": "1", "time": "2h ago",
+    "replies": [
+      { "avatar": "/wip-clone/images/avatar4.jpg", "name": "Rachhit Yon", "handle": "@rachhityon", "bio": "Building plugins for Carrd 🔌", "badges": ["🔌", "✅", "🚀", "🌐", "🏅"] }
+    ]
+  },
+  {
+    "id": 4, "avatar": "/wip-clone/images/lyheng.jpg",
+    "name": "Lyheng Lay", "handle": "@lyhenglay", "pro": true,
+    "bio": "Building Crisp & shipping open source tools 🛠️",
+    "links": ["🌐 lyhenglay.name"], "more": "and More ...🤝",
+    "badges": ["🔌", "✅", "🚀", "🌐", "🏅"],
+    "text": "Messi winning the worldcup is the greatest thing ever",
+    "mention": { "tag": "#GOAT", "logo": "/wip-clone/images/tiny.svg", "name": "GOAT", "handle": "#GOAT", "desc": "Greatest Of All Time — celebrating legends" },
+    "embed": "/wip-clone/images/messi.webp", "likes": "0", "time": "2h ago", "replies": []
+  },
+  {
+    "id": 5, "avatar": "/wip-clone/images/avatar4.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["💻", "🚀", "✅", "🌟", "⚡"],
+    "text": "the goat is back!",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 6, "avatar": "/wip-clone/images/lyheng.jpg",
+    "name": "Lyheng Lay", "handle": "@lyheng", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🌍", "✅", "💡", "🚀", "🏅"],
+    "text": "you'll never understand the pain i'm going through.",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 7, "avatar": "/wip-clone/images/avatar7.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["☕", "✅", "🚀", "🌟", "🎯"],
+    "text": "life.",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 8, "avatar": "/wip-clone/images/avatar8.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🏆", "✅", "⚡", "🌟", "🎮"],
+    "text": "im tired but what can i do?",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 9, "avatar": "/wip-clone/images/avatar9.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🎮", "🚀", "✅", "🌟", "🏅"],
+    "text": "i wanna be alone.",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 10, "avatar": "/wip-clone/images/avatar10.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["📚", "✅", "🚀", "💡", "🌟"],
+    "text": "have goodbye dinner with family",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 11, "avatar": "/wip-clone/images/avatar11.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🐇", "✅", "🚀", "🌟", "🏅"],
+    "text": "i hate this.",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 12, "avatar": "/wip-clone/images/avatar12.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🐬", "✅", "🌟", "💎", "🚀"],
+    "text": "never be boring or else you're terrible",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 13, "avatar": "/wip-clone/images/avatar13.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["❤️", "✅", "🌟", "🏅", "💡"],
+    "text": "what is love?",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 14, "avatar": "/wip-clone/images/avatar14.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🌸", "✅", "🚀", "🌟", "💎"],
+    "text": "i expected happiness",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 15, "avatar": "/wip-clone/images/avatar15.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["💼", "✅", "🚀", "🌟", "🏅"],
+    "text": "who knows if we are lucky?",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 16, "avatar": "/wip-clone/images/avatar3.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🥇", "🚀", "✅", "🌟", "🎯"],
+    "text": "trying your best is what makes you stronger",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  },
+  {
+    "id": 17, "avatar": "/wip-clone/images/avatar12.jpg",
+    "name": "Imi Borbas", "handle": "@imiborbas", "pro": false,
+    "bio": "Builder & maker shipping things on the internet 🚀",
+    "links": ["🌐 imiborbas.com"], "more": "and More ...🤝",
+    "badges": ["🚀", "✅", "💎", "🌟", "🏅"],
+    "text": "RAKHIE",
+    "mention": null, "embed": null, "likes": "0", "time": "1h ago", "replies": []
+  }
+]

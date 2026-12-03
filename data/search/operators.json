@@ -1,0 +1,7 @@
+[
+  { "code": "from:marc", "desc": "Created by @marc" },
+  { "code": "before:2018-01-01", "desc": "Created before 2018" },
+  { "code": "after:2018-01-01", "desc": "Created in 2018 or later" },
+  { "code": "#life", "desc": "Tagged with #life" },
+  { "code": "@marc", "desc": "Mentioning @marc" }
+]

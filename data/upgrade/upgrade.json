@@ -1,0 +1,57 @@
+[
+  {
+    "icon": "🧊",
+    "title": "Streak Freezes",
+    "desc": "Protect your streak when you miss a day"
+  },
+  {
+    "icon": "🚧",
+    "title": "Support WIP",
+    "desc": "Fund on-going development of the WIP platform"
+  },
+  {
+    "icon": "🎁",
+    "title": "Deals",
+    "desc": "Get huge discounts on many apps and services"
+  },
+  {
+    "icon": "🛠️",
+    "title": "Unlimited Projects",
+    "desc": "Add as many projects as you want"
+  },
+  {
+    "icon": "🔥",
+    "title": "Dark Mode",
+    "desc": "Enable Dark Mode throughout the website"
+  },
+  {
+    "icon": "💎",
+    "title": "Pro Badge",
+    "desc": "Show off your support with the Pro badge"
+  },
+  {
+    "icon": "📊",
+    "title": "Shipping Stats",
+    "desc": "Get detailed stats on your productivity"
+  },
+  {
+    "icon": "💰",
+    "title": "Commit",
+    "desc": "Make a financial commitment to achieve your goals"
+  },
+  {
+    "icon": "⛔️",
+    "title": "Hide Ads",
+    "desc": "Disable all ads on the website"
+  },
+  {
+    "icon": "🔒",
+    "title": "Private Projects",
+    "desc": "Hide your projects from the public"
+  },
+  {
+    "icon": "🔇",
+    "title": "Mute Users",
+    "desc": "Mute users from your feed"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1, "theme": "marsputer",
+    "title": "Marsputer", "desc": "A fully interactive Mars desktop OS in your browser",
+    "logo": { "type": "img", "src": "/wip-clone/images/moon.webp", "alt": "avatar1" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar1.jpg", "emoji": null, "handle": "@Nomadsteve" }
+  },
+  {
+    "id": 2, "theme": "theaquest",
+    "title": "theaquest.com", "desc": "personal site to log my life and share my building journey",
+    "logo": { "type": "emoji", "value": "👩" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar2.jpg", "emoji": null, "handle": "@theaquest" }
+  },
+  {
+    "id": 3, "theme": "blog",
+    "title": "Blog - Writing", "desc": "Logging some writings ideas / content",
+    "logo": { "type": "emoji", "value": "✍️" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar3.jpg", "emoji": null, "handle": "@chrisdevz" }
+  },
+  {
+    "id": 4, "theme": "altcaption",
+    "title": "AltCaption", "desc": "Alt text, but make it good.",
+    "logo": { "type": "img", "src": "/wip-clone/images/purple.webp", "alt": "purple" },
+    "footer": { "launch": true, "avatar": "/wip-clone/images/avatar4.jpg", "emoji": null, "handle": "@hboon" }
+  },
+  {
+    "id": 5, "theme": "tailgrids",
+    "title": "Tailgrids", "desc": "React Tailwind CSS UI components, blocks and templates",
+    "logo": { "type": "img", "src": "/wip-clone/images/g.webp", "alt": "g" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar1.jpg", "emoji": null, "handle": "@musharof" }
+  },
+  {
+    "id": 6, "theme": "algotype",
+    "title": "algotype", "desc": "Build algorithm muscle memory",
+    "logo": { "type": "emoji", "value": "👨‍💻" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar2.jpg", "emoji": null, "handle": "@scompar" }
+  },
+  {
+    "id": 7, "theme": "marsputer",
+    "title": "life", "desc": "My life, but better",
+    "logo": { "type": "emoji", "value": "🧬" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar1.jpg", "emoji": null, "handle": "@Nomadsteve" }
+  },
+  {
+    "id": 8, "theme": "theaquest",
+    "title": "Zilt", "desc": "A CRM for location-based service businesses",
+    "logo": { "type": "emoji", "value": "📍" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar2.jpg", "emoji": null, "handle": "@theaquest" }
+  },
+  {
+    "id": 9, "theme": "blog",
+    "title": "Offerte.cc", "desc": "Making quotes, but 10x faster and 10x better with AI.",
+    "logo": { "type": "emoji", "value": "📄" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar3.jpg", "emoji": null, "handle": "@chrisdevz" }
+  },
+  {
+    "id": 10, "theme": "altcaption",
+    "title": "motion control ai", "desc": "turns static images into dynamic, lifelike videos",
+    "logo": { "type": "img", "src": "/wip-clone/images/purple.webp", "alt": "purple" },
+    "footer": { "launch": true, "avatar": null, "emoji": "🎥", "handle": "@hboon" }
+  },
+  {
+    "id": 11, "theme": "tailgrids",
+    "title": "Tailgrids", "desc": "React Tailwind CSS UI components, blocks and templates",
+    "logo": { "type": "img", "src": "/wip-clone/images/g.webp", "alt": "g" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar1.jpg", "emoji": null, "handle": "@musharof" }
+  },
+  {
+    "id": 12, "theme": "algotype",
+    "title": "algotype", "desc": "Build algorithm muscle memory",
+    "logo": { "type": "emoji", "value": "👷" },
+    "footer": { "launch": false, "avatar": "/wip-clone/images/avatar2.jpg", "emoji": null, "handle": "@scompar" }
+  }
+]

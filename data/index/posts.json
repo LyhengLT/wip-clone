@@ -1,0 +1,251 @@
+[
+  {
+    "id": 1,
+    "avatar": "images/avatar1.jpg",
+    "name": "Hengheng Chhim",
+    "handle": "@henghengchhim",
+    "bio": "Love to make stuff for the web and thought leader @PimjoLabs 🤝",
+    "link": "",
+    "badges": ["🥇", "🚀", "✅", "🏅", "🌟"],
+    "text": "Welcome to Otres Technology!",
+    "mention": null,
+    "likes": "1B",
+    "time": "23m ago"
+  },
+  {
+    "id": 2,
+    "avatar": "images/avatar2.jpg",
+    "name": "Sophanaroth Hang",
+    "handle": "@sophanarothhang",
+    "bio": "Building cool products and shipping every day 🚀",
+    "link": "🚀 sophanaroth.com",
+    "badges": ["🚀", "✨", "🏅", "✅", "💎"],
+    "text": "🎮created an 8bitdo website concept because their website is such a mess",
+    "mention": {
+      "tag": "#lawnbot",
+      "logo": "images/tiny.svg",
+      "name": "Lawnbot",
+      "handle": "#lawnbot",
+      "desc": "AI-powered lawn care assistant - automates mowing schedules"
+    },
+    "likes": "0",
+    "time": "10m ago"
+  },
+  {
+    "id": 3,
+    "avatar": "images/avatar3.jpg",
+    "name": "Dymond Kong",
+    "handle": "@dymondkong",
+    "bio": "Game lover and web designer 🎮",
+    "link": "🎮 dymondkong.com",
+    "badges": ["🎮", "🥇", "✅"],
+    "text": "🎮 Designed a new landing page for my game studio",
+    "mention": null,
+    "likes": "5",
+    "time": "15m ago"
+  },
+  {
+    "id": 4,
+    "avatar": "images/avatar4.jpg",
+    "name": "Rachhit Yon",
+    "handle": "@rachhityon",
+    "bio": "Building plugins and widgets for Carrd sites 🌐",
+    "link": "🌐 custombutton.icon.carrd.co",
+    "badges": ["🥇", "✅", "🚀", "🏅", "🌟"],
+    "text": "I'll take this as a positive review!",
+    "mention": {
+      "tag": "#carrd",
+      "logo": "images/tiny.svg",
+      "name": "Carrd",
+      "handle": "#carrd",
+      "desc": "Simple, free, fully responsive one-page sites"
+    },
+    "likes": "3",
+    "time": "20m ago"
+  },
+  {
+    "id": 5,
+    "avatar": "images/avatar5.png",
+    "name": "Visal Bang",
+    "handle": "@visalbang",
+    "bio": "Indie hacker building tools for creators 🛠️",
+    "link": "🛠️ visalbang.com",
+    "badges": ["🛠️", "✅", "🚀", "💡", "🌟"],
+    "text": "🛠️ Shipped a new feature for my SaaS today",
+    "mention": null,
+    "likes": "12",
+    "time": "30m ago"
+  },
+  {
+    "id": 6,
+    "avatar": "images/avatar6.jpg",
+    "name": "Thyea Sorn",
+    "handle": "@thyeasorn",
+    "bio": "Full-stack dev shipping daily 🌿",
+    "link": "🌿 thyea.dev",
+    "badges": ["🌿", "✅", "🚀", "🏅", "🌟"],
+    "text": "Working on a new dashboard feature for my startup",
+    "mention": null,
+    "likes": "7",
+    "time": "35m ago"
+  },
+  {
+    "id": 7,
+    "avatar": "images/avatar7.jpg",
+    "name": "Sambath Keo",
+    "handle": "@sambathkeo",
+    "bio": "Bootstrapped founder | building in public 💻",
+    "link": "💻 sambath.io",
+    "badges": ["💻", "✅", "🚀", "🌟", "💎"],
+    "text": "Just launched my new product on Product Hunt!",
+    "mention": null,
+    "likes": "50",
+    "time": "40m ago"
+  },
+  {
+    "id": 8,
+    "avatar": "images/avatar8.jpg",
+    "name": "Sophea Phoeun",
+    "handle": "@sopheaphoeun",
+    "bio": "Gaming and coding enthusiast ⚽",
+    "link": "",
+    "badges": ["⚽", "✅", "🌟", "🏅", "🚀"],
+    "text": "Never Lost in Efootball.",
+    "mention": {
+      "tag": "#MRLaughter",
+      "logo": "images/tiny.svg",
+      "name": "MR Laughter",
+      "handle": "#MRLaughter",
+      "desc": "Making the world laugh one post at a time"
+    },
+    "likes": "10M",
+    "time": "8m ago"
+  },
+  {
+    "id": 9,
+    "avatar": "images/avatar9.jpg",
+    "name": "Killin Toch",
+    "handle": "@killintoch",
+    "bio": "Game lover and developer 🎮",
+    "link": "🎮 killintoch.com",
+    "badges": ["🎮", "🚀", "✅", "🌟", "🏅"],
+    "text": "🎮 I love men ! created an 8bitdo website concept because their website is such a mess",
+    "mention": {
+      "tag": "#lawnbot",
+      "logo": "images/tiny.svg",
+      "name": "Lawnbot",
+      "handle": "#lawnbot",
+      "desc": "AI-powered lawn care assistant - automates mowing schedules"
+    },
+    "likes": "10M",
+    "time": "8m ago"
+  },
+  {
+    "id": 10,
+    "avatar": "images/avatar10.jpg",
+    "name": "Yuri Teng",
+    "handle": "@yuriteng",
+    "bio": "Hard-working student and maker 📚",
+    "link": "📚 yuriteng.com",
+    "badges": ["📚", "✅", "🚀", "💡", "🌟"],
+    "text": "Study hard is what makes me a strong woman!",
+    "mention": {
+      "tag": "#HARDWORKING",
+      "logo": "images/tiny.svg",
+      "name": "Hard Working",
+      "handle": "#HARDWORKING",
+      "desc": "Community for hardworking makers and students"
+    },
+    "likes": "10M",
+    "time": "8m ago"
+  },
+  {
+    "id": 11,
+    "avatar": "images/avatar11.jpg",
+    "name": "Liminh Math",
+    "handle": "@liminhmath",
+    "bio": "Team Otres Technology 🐇",
+    "link": "🐇 otres.tech",
+    "badges": ["🐇", "✅", "🚀", "🌟", "🏅"],
+    "text": "🐇 Building the future of tech at Otres",
+    "mention": null,
+    "likes": "8",
+    "time": "12m ago"
+  },
+  {
+    "id": 12,
+    "avatar": "images/avatar12.jpg",
+    "name": "Kim Mouy",
+    "handle": "@narycutegurl",
+    "bio": "Ocean lover and creator 🐬",
+    "link": "🐬 kimmouy.com",
+    "badges": ["🐬", "✅", "🌟", "💎", "🚀"],
+    "text": "🐬 We are going to E-mart after work",
+    "mention": {
+      "tag": "#EMART",
+      "logo": "images/tiny.svg",
+      "name": "EMART",
+      "handle": "#EMART",
+      "desc": "E-mart shopping community and deals"
+    },
+    "likes": "100M",
+    "time": "8m ago"
+  },
+  {
+    "id": 13,
+    "avatar": "images/avatar13.jpg",
+    "name": "Sensonita Mit",
+    "handle": "@sensonitamit",
+    "bio": "BIU proud student ❤️",
+    "link": "❤️ biu.edu.kh",
+    "badges": ["❤️", "✅", "🌟", "🏅", "💡"],
+    "text": "❤️ BIU is the best Uni for me",
+    "mention": {
+      "tag": "#BIU",
+      "logo": "images/tiny.svg",
+      "name": "BIU",
+      "handle": "#BIU",
+      "desc": "Build in University - community for university makers"
+    },
+    "likes": "10M",
+    "time": "8m ago"
+  },
+  {
+    "id": 14,
+    "avatar": "images/avatar14.jpg",
+    "name": "Sreymean Phoeung",
+    "handle": "@sreymeanphoeung",
+    "bio": "Proud member of Otres team 🌸",
+    "link": "🌸 sreymean.com",
+    "badges": ["🌸", "✅", "🚀", "🌟", "💎"],
+    "text": "Neary Otres is the best",
+    "mention": {
+      "tag": "#WeAreOtres",
+      "logo": "images/tiny.svg",
+      "name": "We Are Otres",
+      "handle": "#WeAreOtres",
+      "desc": "Otres Technology team community"
+    },
+    "likes": "10M",
+    "time": "8m ago"
+  },
+  {
+    "id": 15,
+    "avatar": "images/avatar15.jpg",
+    "name": "Rumduol Pal",
+    "handle": "@rumduolpal",
+    "bio": "PA at Otres Technology 💼",
+    "link": "💼 otres.tech",
+    "badges": ["💼", "✅", "🚀", "🌟", "🏅"],
+    "text": "PA at Otres Technology",
+    "mention": {
+      "tag": "#PA",
+      "logo": "images/tiny.svg",
+      "name": "Personal Assistant",
+      "handle": "#PA",
+      "desc": "Community for personal assistants and office managers"
+    },
+    "likes": "6",
+    "time": "5m ago"
+  }
+]
